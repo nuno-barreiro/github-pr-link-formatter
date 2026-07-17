@@ -1,11 +1,9 @@
 {
-	"id": "sample-plugin",
-	"name": "Sample Plugin",
+	"id": "github-pr-link-formatter",
+	"name": "GitHub PR Link Formatter",
 	"version": "1.0.0",
 	"minAppVersion": "1.0.0",
-	"description": "Demonstrates some of the capabilities of the Obsidian API.",
-	"author": "Obsidian",
-	"authorUrl": "https://obsidian.md",
-	"fundingUrl": "https://obsidian.md/pricing",
+	"description": "Formats pasted GitHub PR URLs into [PR #123 `repo-name`](url) markdown links.",
+	"author": "Nuno Barreiro",
 	"isDesktopOnly": false
 }
